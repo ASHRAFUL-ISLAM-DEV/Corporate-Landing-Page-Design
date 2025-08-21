@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+:focus-visible {
+    outline: -webkit-focus-ring-color auto 0px !important;
+}
+
+@theme {
+  --breakpoint-sm: 320px;
+  --breakpoint-md: 600px;
+  --breakpoint-lg: 1024px;
+}
